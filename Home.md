@@ -1,8 +1,8 @@
 Usage
 =====
-- Copy and paste the script or use it to generate Add-on.
-- Run "欠損文字チェック" for highlighting
-- Run "文字変換" for converting characters
+- Select "Tools" > "Script Editor..."
+- Copy and paste the google script "script.gs" and save
+- Select "Run" > "addHighlight" or "convertCharacters"
 
 使い方
 =====
