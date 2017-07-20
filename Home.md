@@ -1,9 +1,3 @@
-Usage
-=====
-- Select "Tools" > "Script Editor..."
-- Copy and paste the google script "script.gs" and save
-- Select "Run" > "addHighlight" or "convertCharacters"
-
 使い方
 =====
 - ドキュメントを開くとアドオン内にコマンドが作成されます。
